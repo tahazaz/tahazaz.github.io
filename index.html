@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101619" />
+    <meta name="description" content="Taha Zazari, élève-ingénieur à Toulouse INP – ENSEEIHT. Projets, parcours et intérêts de recherche en intelligence artificielle et mathématiques appliquées." />
+    <meta property="og:title" content="Taha Zazari — E-portfolio" />
+    <meta property="og:description" content="Sciences du Numérique · Intelligence artificielle · Mathématiques appliquées" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tahazaz.github.io/" />
+    <meta property="og:image" content="https://tahazaz.github.io/social-card.svg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <title>Taha Zazari — E-portfolio</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('tz-theme') === 'light' ? 'light' : 'dark';
+        const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('tz-lang');
+        document.documentElement.lang = lang === 'en' ? 'en' : 'fr';
+      } catch (_) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Activez JavaScript pour consulter le portfolio de Taha Zazari. / Please enable JavaScript to view Taha Zazari’s portfolio.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
